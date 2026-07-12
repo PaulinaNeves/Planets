@@ -1,0 +1,152 @@
+
+import { HiOutlineMenuAlt3 } from "react-icons/hi";
+import { RiCloseLargeFill } from "react-icons/ri";
+import { useState } from "react";
+
+export default function NavBar() {
+  const [isMenuOpen, setMenuOpen] = useState(false);
+  const toggleMenu = () =>{
+    setMenuOpen(!isMenuOpen); 
+  }
+  const styles = {
+    link: "hover:text-violet-900 px-1 py-1 transition-colors duration-900 rounded-md hover:bg-white",
+  };
+  return (
+    <div className="justify-between">
+      <nav className="bg-violet-900 text-white">
+        <div className="flex p-4 justify-between items-center mx-auto container">
+          <img
+            src="./src/assets/ChatGPT_Image_Jul_12__2026__05_12_17_PM-removebg-preview.png"
+            alt="earth logo"
+            srcset=""
+            className="w-20"
+          />
+          {/* NavBar for large screens*/}
+          <ul className="md:flex hidden space-x-6">
+            <li>
+              <a className={styles.link} href="#">
+                Home
+              </a>
+            </li>
+
+            <li>
+              <a className={styles.link} href="#">
+                Mercury
+              </a>
+            </li>
+            <li>
+              <a className={styles.link} href="#">
+                Venus
+              </a>
+            </li>
+
+            <li>
+              <a className={styles.link} href="#">
+                Earth
+              </a>
+            </li>
+            <li>
+              <a className={styles.link} href="#">
+                Mars
+              </a>
+            </li>
+
+            <li>
+              <a className={styles.link} href="#">
+                Jupter
+              </a>
+            </li>
+            <li>
+              <a className={styles.link} href="#">
+                Sapturn
+              </a>
+            </li>
+
+            <li>
+              <a className={styles.link} href="#">
+                Uran
+              </a>
+            </li>
+            <li>
+              <a className={styles.link} href="#">
+                Neptun
+              </a>
+            </li>
+            <li>
+              <a className={styles.link} href="#">
+                Quiz
+              </a>
+            </li>
+          </ul>
+          <div className="md:hidden cursor-pointer">
+            {isMenuOpen ? (<RiCloseLargeFill size={22} onClick={toggleMenu} />
+               
+              
+            ) : (
+             <HiOutlineMenuAlt3 size={20} onClick={toggleMenu} />
+            )}
+          </div>
+        </div>
+        {isMenuOpen && (
+          <ul className="flex mt-4 flex-col items-center md:hidden space-y-6">
+          <li>
+            <a className={`${styles.link} block`} href="#">
+              Home
+            </a>
+          </li>
+
+          <li>
+            <a className={`${styles.link} block`} href="#">
+              Mercury
+            </a>
+          </li>
+          <li>
+            <a className={`${styles.link} block`} href="#">
+              Venus
+            </a>
+          </li>
+
+          <li>
+            <a className={`${styles.link} block`} href="#">
+              Earth
+            </a>
+          </li>
+          <li>
+            <a className={`${styles.link} block`} href="#">
+              Mars
+            </a>
+          </li>
+
+          <li>
+            <a className={`${styles.link} block`} href="#">
+              Jupter
+            </a>
+          </li>
+          <li>
+            <a className={`${styles.link} block`} href="#">
+              Sapturn
+            </a>
+          </li>
+
+          <li>
+            <a className={`${styles.link} block`} href="#">
+              Uran
+            </a>
+          </li>
+          <li>
+            <a className={`${styles.link} block`} href="#">
+              Neptun
+            </a>
+          </li>
+          <li>
+            <a className={`${styles.link} block`} href="#">
+              Quiz
+            </a>
+          </li>
+        </ul>
+        )}
+        
+      </nav>
+    </div>
+  );
+}
