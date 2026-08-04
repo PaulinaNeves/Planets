@@ -29,9 +29,7 @@ export default function Home() {
 
             <div className="flex-3">
                 <img src="./src/assets/aircrapt.png" className="w-screen hover:shadow-2xs hover:shadow-amber-50 h-screen" alt="Rocket" />
-
             </div>
-
         </section>
       </div>
     </>
