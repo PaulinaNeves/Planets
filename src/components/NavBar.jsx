@@ -11,25 +11,24 @@ export default function NavBar() {
     link: "bg-violet-900 hover:shadow-amber-200 hover:shadow-lg hover:text-violet-900 px-2 py-2 transition-colors duration-900 rounded-md hover:bg-amber-100",
   };
   return (
-    <div className="justify-between">
+    <div className="justify-between outline-4 outline-amber-300 ">
       <nav className="fixed z-50  w-full bg-violet-900 text-white">
         <div className="flex p-3 justify-between items-center mx-auto container">
           <img
             src="./src/assets/ChatGPT_Image_Jul_12__2026__05_12_17_PM-removebg-preview.png"
             alt="earth logo"
-            srcset=""
             className="w-20"
           />
           {/* NavBar for large screens*/}
           <ul className="md:flex hidden space-x-6">
             <li>
-              <a className={styles.link} href="#">
+              <a className={styles.link} href="./">
                 Home
               </a>
             </li>
 
             <li>
-              <a className={styles.link} href="#">
+              <a className={styles.link} href="./Mercury">
                 Mercury
               </a>
             </li>

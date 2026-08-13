@@ -4,7 +4,7 @@ import { StrictMode } from "react";
 import "./index.css";
 
 import Home from "./pages/Home";
-import Planets from "./pages/Planets";
+import Mercury from "./pages/Mercury";
 import PlanetsDetails from "./pages/PlanetsDetails";
 import NotFound from "./pages/NotFound";
 
@@ -13,9 +13,13 @@ const router = createBrowserRouter([
     path: "/", 
     element:<Home />,
   },
+    {
+    path: "/Mercury", 
+    element: <Mercury />,
+  },
   {
-    path: "/Planets", 
-    element: <Planets />,
+    path: "/Mercury", 
+    element: <Mercury />,
   },
   {
     path: "/PlanetsDetails", 
