@@ -33,13 +33,13 @@ export default function NavBar() {
               </a>
             </li>
             <li>
-              <a className={styles.link} href="#">
+              <a className={styles.link} href="./Venus">
                 Venus
               </a>
             </li>
 
             <li>
-              <a className={styles.link} href="#">
+              <a className={styles.link} href="./Earth">
                 Earth
               </a>
             </li>
@@ -56,18 +56,18 @@ export default function NavBar() {
             </li>
             <li>
               <a className={styles.link} href="#">
-                Sapturn
+                Saturn
               </a>
             </li>
 
             <li>
               <a className={styles.link} href="#">
-                Uran
+                Uranus
               </a>
             </li>
             <li>
               <a className={styles.link} href="#">
-                Neptun
+                Neptune
               </a>
             </li>
             <li>

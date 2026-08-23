@@ -5,8 +5,10 @@ import "./index.css";
 
 import Home from "./pages/Home";
 import Mercury from "./pages/Mercury";
-import PlanetsDetails from "./pages/PlanetsDetails";
+import Planets from "./pages/Planets";
 import NotFound from "./pages/NotFound";
+import Venus from "./pages/Venus";
+import Earth from "./pages/Earth";
 
 const router = createBrowserRouter([
   {
@@ -18,12 +20,16 @@ const router = createBrowserRouter([
     element: <Mercury />,
   },
   {
-    path: "/Mercury", 
-    element: <Mercury />,
+    path: "/Venus", 
+    element: <Venus />,
   },
   {
-    path: "/PlanetsDetails", 
-    element: <PlanetsDetails />,
+    path: "/Earth", 
+    element: <Earth />,
+  },
+  {
+    path: "/Planets", 
+    element: <Planets />,
   },
   {
     path: "*", 

@@ -1,5 +1,5 @@
 
-export default function PlanetsDetails() {
+export default function Planets() {
 
     return(
         <>

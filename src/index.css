@@ -1,5 +1,6 @@
 @import "tailwindcss";
 
+
 *,
 *::before,
 *::after {
@@ -26,6 +27,7 @@ body {
 }
 
 p {
+  font-size:large;
   margin: 1rem;
   text-wrap-style: pretty;
 }
