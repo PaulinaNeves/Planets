@@ -10,6 +10,7 @@ import NotFound from "./pages/NotFound";
 import Venus from "./pages/Venus";
 import Earth from "./pages/Earth";
 
+
 const router = createBrowserRouter([
   {
     path: "/", 

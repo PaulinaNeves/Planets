@@ -1,18 +1,34 @@
 import { HiOutlineMenuAlt3 } from "react-icons/hi";
 import { RiCloseLargeFill } from "react-icons/ri";
-import { useState } from "react";
+import { useState, useEffect } from "react";
 
 export default function NavBar() {
   const [isMenuOpen, setMenuOpen] = useState(false);
   const toggleMenu = () => {
     setMenuOpen(!isMenuOpen);
   };
+
+  const [scrolled, setScrolled]= useState(false);
+
+  useEffect(()=>{
+
+    const handleScroll = ()=>{
+       setScrolled(window.scrollY>70);
+    };
+
+    window.addEventListener("scroll", handleScroll);
+
+    return ()=>{
+      window.removeEventListener("scroll", handleScroll);
+    };
+  },[]);
+
   const styles = {
-    link: "bg-violet-900 hover:shadow-amber-200 hover:shadow-lg hover:text-violet-900 px-2 py-2 transition-colors duration-900 rounded-md hover:bg-amber-100",
+    link:"bg-transparent hover:shadow-amber-200 hover:shadow-lg hover:text-black px-2 py-2 transition-colors duration-900 rounded-md hover:bg-amber-100",
   };
   return (
-    <div className="justify-between outline-4 outline-amber-300 ">
-      <nav className="fixed z-50  w-full bg-violet-900 text-white">
+    <div className="justify-between outline-4 ">
+      <nav className={`fixed z-50 w-full transition-all duration-200 text-white ${scrolled? ' bg-black/40 backdrop-blur-sm' : ' bg-black/40 backdrop-blur-0 ' }`}>
         <div className="flex p-3 justify-between items-center mx-auto container">
           <img
             src="./src/assets/ChatGPT_Image_Jul_12__2026__05_12_17_PM-removebg-preview.png"
