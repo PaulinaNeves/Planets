@@ -3,6 +3,7 @@ import Footer from "../components/Footer";
 import NavBar from "../components/NavBar";
 import gsap from "gsap";
 import {ScrollTrigger} from "gsap/all";
+import PlanetsList from "../components/PlanetsList";
 
 gsap.registerPlugin(useGSAP, ScrollTrigger);
 
@@ -34,11 +35,11 @@ useGSAP(()=>{
         <NavBar />
         <section className="container h-full mx-auto justify-items-center items-center flex">
           <div className="text-center flex-4">
-            <div className="bg-ambfer-300 font-mono text-5xl text-bold text-white">
+            <div className="font-mono text-5xl text-bold text-white">
               Explore the Solar System <br /> and <br /> discover every planet!
             </div>
             <div className="bg-amfber-600 justify-between text-2xl p-6 justify-items-center text-bold flex text-white">
-              <div className="bg-ambfer-800 space-x-10 md:flex-1 md:space-y-4 flex-2">
+              <div className="bg-ambfer-800 space-x-10 md:flex-1 md:space-y-4 sm:flex-2">
                 <button className={styles.link} type="button">
                   Get Start
                 </button>
@@ -49,7 +50,7 @@ useGSAP(()=>{
             </div>
           </div>
 
-          <div className="flex-3">
+          <div className="flex-3 ">
             <img
               src="./src/assets/aircrapt.png"
               className="w-screen mask-y-from-75% hover:shadow-2xs aircraft hover:shadow-amber-50 h-screen"
@@ -58,6 +59,7 @@ useGSAP(()=>{
           </div>
         </section>
       </div>
+      <PlanetsList />
       <Footer />
     </>
   );
