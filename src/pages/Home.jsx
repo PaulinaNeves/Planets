@@ -31,10 +31,10 @@ useGSAP(()=>{
   return (
     <>
       {/*  */}
-      <div className="h-screen w-full bg-[url('/src/assets/space.png')] bg-cover relative">
+      <div className="h-screen w-full bg-[url('/src/assets/space.png')] bg-center relative">
         <NavBar />
         <section className="container h-full mx-auto justify-items-center items-center flex">
-          <div className="text-center flex-4">
+          <div className="text-center lg:flex-4 ">
             <div className="font-mono text-5xl text-bold text-white">
               Explore the Solar System <br /> and <br /> discover every planet!
             </div>

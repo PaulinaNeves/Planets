@@ -80,7 +80,7 @@ export default function Curiosity() {
             </div>
           </div>
 
-          <div className="flex-1  border-opacity-10 to-transparent flex items-center justify-center bg-[url('src/assets/Mercury/mercuryCuriosity.png')] "></div>
+          <div className="flex-1  border-opacity-10 to-transparent flex items-center justify-center bg-[url('src/assets/mercury/mercuryCuriosity.png')] "></div>
         </section>
       </div>
     </>

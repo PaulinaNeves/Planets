@@ -56,7 +56,7 @@ export default function Facts() {
             </div>
             
           </div>
-          <div className="flex-1/6 h-300 relative w-200 bg-no-repeat bg-cover bg-[url('src/assets/Mercury/MercuryFacts.png')] border-amber-100 border-2 rounded-l-full flex ">
+          <div className="flex-1/6 h-300 relative w-200 bg-no-repeat bg-center bg-[url('src/assets/mercury/MercuryFacts.png')] border-amber-100 border-2 rounded-l-full flex ">
            
           </div>
         </section>

@@ -4,7 +4,6 @@ import { useGSAP } from "@gsap/react";
 import { FiSun } from "react-icons/fi";
 import { IoEarth } from "react-icons/io5";
 import { WiThermometer } from "react-icons/wi";
-import { SlCalender } from "react-icons/sl";
 import { IoPlanetOutline } from "react-icons/io5";
 import { ScrollTrigger, SplitText } from "gsap/all";
 
@@ -52,12 +51,12 @@ export default function Curiosity() {
               <div className="font-light ">
                 <h2 className="venus-curiosity-text text-5xl text-center">Curiosities</h2>
                 <ul className=" m-16">
-                  <li className="flex space-x-4 p-4">
+                  <li className="lg:flex flex space-x-4 p-4">
                     {" "}
-                    <FiSun className="text-2xl" />
+                    <FiSun className="text-2xl md:text-sm" />
                     <span className="venus-curiosity-text">A day lasts longer than a year.  </span>
                   </li>
-                  <li className="flex space-x-4 p-4">
+                  <li className="lg:flex flex space-x-4 p-4">
                     <IoEarth className="text-2xl" />{" "}
                     <span className="venus-curiosity-text">
                       {" "}
@@ -65,11 +64,11 @@ export default function Curiosity() {
                       Similar in size to Earth. 
                     </span>
                   </li>
-                  <li className="flex space-x-4 p-4">
+                  <li className="lg:flex flex space-x-4 p-4">
                     <IoPlanetOutline className="text-2xl" />
                     <span className="venus-curiosity-text">It is the smallest planet in the Solar System.</span>
                   </li>
-                  <li className="flex space-x-4 p-4">
+                  <li className="lg:flex flex space-x-4 p-4">
                     <WiThermometer className="text-2xl" />
                     <span className="venus-curiosity-text">
                       {" "}
@@ -81,7 +80,7 @@ export default function Curiosity() {
             </div>
           </div>
 
-          <div className="flex-1  border-opacity-10 to-transparent flex items-center justify-center bg-[url('src/assets/venus/venusCuriosity.png')] "></div>
+          <div className="lg:flex-1 border-opacity-10 to-transparent flex items-center justify-center bg-[url('src/assets/venus/venusCuriosity.png')] "></div>
         </section>
       </div>
     </>

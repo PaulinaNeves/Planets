@@ -32,7 +32,7 @@ export default function Venus() {
 
   return (
     <>
-      <div className="h-200 bg-[url('src/assets/venus.png')]  w-screen bg-no-reapet bg-cover ">
+      <div className="h-200 bg-[url('src/assets/venus.png')]  w-screen bg-no-reapet bg-center ">
         <NavBar />
         <section className="flex venus-page justify-items-center h-full w-full justify-center items-center ">
           <div className="lg:flex-1  w-full md:justify-items-center md:items-center md:justify-center  justify-items-center items-center justify-center m-8 text-white ">

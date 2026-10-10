@@ -9,6 +9,7 @@ import Planets from "./pages/Planets";
 import NotFound from "./pages/NotFound";
 import Venus from "./pages/Venus";
 import Earth from "./pages/Earth";
+import Mars from "./pages/Mars";
 
 
 const router = createBrowserRouter([
@@ -27,6 +28,11 @@ const router = createBrowserRouter([
   {
     path: "/Earth", 
     element: <Earth />,
+  },
+
+  {
+    path: "/Mars", 
+    element: <Mars />,
   },
   {
     path: "/Planets", 

@@ -60,11 +60,10 @@ export default function NavBar() {
               </a>
             </li>
             <li>
-              <a className={styles.link} href="#">
+              <a className={styles.link} href="Mars">
                 Mars
               </a>
             </li>
-
             <li>
               <a className={styles.link} href="#">
                 Jupter

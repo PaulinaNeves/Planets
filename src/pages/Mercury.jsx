@@ -31,7 +31,7 @@ export default function Mercury() {
     <>
       <NavBar />
       <div className="h-screen ">
-        <section className="mercury-page outline-4 outline-amber-50 items-center bg-[url('src/assets/mercuryPanet.png')] flex flex-row bg-amber-950/90 justify-center h-full w-screen lg:flex text-wrap justify-items-center">
+        <section className="mercury-page outline-4 bg-center outline-amber-50 items-center bg-[url('src/assets/mercuryPanet.png')] flex flex-row bg-amber-950/90 justify-center h-full w-screen lg:flex text-wrap justify-items-center">
          
 
           <div
@@ -53,7 +53,7 @@ export default function Mercury() {
           </div>
 
            <div
-            className="flex-1/4  flex h-full bg-cover bg-no-repeat w-screen"
+            className="flex-1/4  flex h-full bg-center bg-no-repeat w-screen"
           ></div>
         </section>
         

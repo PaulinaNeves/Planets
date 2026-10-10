@@ -45,7 +45,7 @@ export default function Facts() {
   });
 
   return (
-    <section className="venus-facts min-h-screen w-full overflow-hidden bg-black text-white">
+    <section className="venus-facts min-h-screen w-full overflow-hidden bg-black lg[url('./assets/space.png')] text-white">
       <div className="flex min-h-screen w-full items-center">
         {/* IMAGEM */}
         <div
@@ -62,8 +62,8 @@ export default function Facts() {
             src={venusBigImage}
             alt="Planet Venus"
             className="
-              h-auto
-              w-[80%]
+              h-full
+              w-full
               max-w-162.5
               object-contain
             "
