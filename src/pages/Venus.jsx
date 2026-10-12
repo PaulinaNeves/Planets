@@ -38,16 +38,9 @@ export default function Venus() {
           <div className="lg:flex-1  w-full md:justify-items-center md:items-center md:justify-center  justify-items-center items-center justify-center m-8 text-white ">
             <h1 className="text-5xl split">Exploration</h1>
             <p className="split text-center ">
-              Venus has been visited by several spacecraft, mainly from the
-              former Soviet Union, the United States, Europe, and Japan.
+             Venus has been explored by several spacecraft, including the Venera missions, which successfully landed on its surface. New missions aim to understand why Venus evolved so differently from Earth. 
             </p>{" "}
-            <p className="split text-center">
-              {" "}
-              The Venera missions successfully landed on the surface and
-              transmitted information back to Earth, although they survived only
-              briefly because of the extreme conditions. New missions aim to
-              understand why Venus evolved so differently from Earth.
-            </p>
+            
           </div>
           <div className="h-full flex flex-1 justify-center items-center"></div>
         </section>

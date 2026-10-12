@@ -2,8 +2,8 @@
 import { gsap } from "gsap";
 import { useGSAP } from "@gsap/react";
 import { FiSun } from "react-icons/fi";
+import { IoEarth } from "react-icons/io5";
 import { WiThermometer } from "react-icons/wi";
-import { SlCalender } from "react-icons/sl";
 import { IoPlanetOutline } from "react-icons/io5";
 import { ScrollTrigger, SplitText } from "gsap/all";
 
@@ -11,21 +11,21 @@ gsap.registerPlugin(ScrollTrigger, SplitText);
 
 export default function Curiosity() {
   useGSAP(() => {
-    const split = SplitText.create(".mercury-curiosity-text", {
+    const split = SplitText.create(".venus-curiosity-text", {
       type: "chars",
       mask: "chars",
     });
 
     const tl = gsap.timeline({
       scrollTrigger: {
-        trigger: ".mercury-curiosity",
+        trigger: ".venus-curiosity",
         toggleActions: "play reverse play reverse",
         start: "top 70%",
       },
     });
 
     tl.from(
-      ".mercury-curiosity-img",
+      ".venus-curiosity-img",
       {
         y: 50,
 
@@ -44,35 +44,36 @@ export default function Curiosity() {
 
   return (
     <>
-      <div className="h-screen w-screen border-amber-100 border-b-2 font-light">
-        <section className="mercury-curiosity border-top-4 border-amber-300 md:flex h-full w-full bg-amber-950/90">
+      <div className="h-screen w-screen font-light">
+        <section className="venus-curiosity border-top-4 md:flex h-full w-full  text-white flex bg-[url('src/assets/mercury/mercuryView.png')]">
           <div className="flex flex-col flex-1 h-full justify-center items-center from-amber-950/90 via-amber-950/40 to-transparent">
             <div className="absolute">
-              <div className="font-light text-white">
-                <h2 className="mercury-curiosity-text text-5xl text-center">Curiosities</h2>
+              <div className="font-light ">
+                <h2 className="venus-curiosity-text text-5xl text-center">Curiosities</h2>
                 <ul className=" m-16">
-                  <li className="flex space-x-4 p-4">
+                  <li className="lg:flex flex space-x-4 p-4">
                     {" "}
-                    <SlCalender className="text-2xl" />
-                    <span className="mercury-curiosity-text"> A year on Mercury lasts only 88 Earth days.</span>
+                    <FiSun className="text-2xl md:text-sm" />
+                    <span className="venus-curiosity-text">
+                      Has a large metallic core. </span>
                   </li>
-                  <li className="flex space-x-4 p-4">
-                    <FiSun className="text-2xl" />{" "}
-                    <span className="mercury-curiosity-text">
+                  <li className="lg:flex flex space-x-4 p-4">
+                    <IoEarth className="text-2xl" />{" "}
+                    <span className="venus-curiosity-text">
                       {" "}
-                      A solar day on Mercury lasts about 176 Earth days.
+                     Rocky planet with a solid surface. 
                     </span>
                   </li>
-                  <li className="flex space-x-4 p-4">
+                  <li className="lg:flex flex space-x-4 p-4">
                     <IoPlanetOutline className="text-2xl" />
-                    <span className="mercury-curiosity-text">It is the smallest planet in the Solar System.</span>
+                    <span className="venus-curiosity-text">
+                      Has an extremely thin exosphere. .</span>
                   </li>
-                  <li className="flex space-x-4 p-4">
+                  <li className="lg:flex flex space-x-4 p-4">
                     <WiThermometer className="text-2xl" />
-                    <span className="mercury-curiosity-text">
+                    <span className="venus-curiosity-text">
                       {" "}
-                      It experiences extreme temperature variations between day
-                      and night.
+                      Extreme day-night temperature changes.
                     </span>
                   </li>
                 </ul>
@@ -80,7 +81,7 @@ export default function Curiosity() {
             </div>
           </div>
 
-          <div className="flex-1  border-opacity-10 to-transparent flex items-center justify-center bg-[url('src/assets/mercury/mercuryCuriosity.png')] "></div>
+          <div className="lg:flex-1 border-opacity-10 to-transparent flex items-center justify-center bg-[url('src/assets/venus/venusCuriosity.png')] "></div>
         </section>
       </div>
     </>

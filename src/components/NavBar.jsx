@@ -13,7 +13,7 @@ export default function NavBar() {
   useEffect(()=>{
 
     const handleScroll = ()=>{
-       setScrolled(window.scrollY>70);
+       setScrolled(window.scrollY>10);
     };
 
     window.addEventListener("scroll", handleScroll);
@@ -60,33 +60,33 @@ export default function NavBar() {
               </a>
             </li>
             <li>
-              <a className={styles.link} href="Mars">
+              <a className={styles.link} href="./Mars">
                 Mars
               </a>
             </li>
             <li>
-              <a className={styles.link} href="#">
+              <a className={styles.link} href="./Jupter">
                 Jupter
               </a>
             </li>
             <li>
-              <a className={styles.link} href="#">
+              <a className={styles.link} href="./Saturn">
                 Saturn
               </a>
             </li>
 
             <li>
-              <a className={styles.link} href="#">
+              <a className={styles.link} href="./Uranus">
                 Uranus
               </a>
             </li>
             <li>
-              <a className={styles.link} href="#">
+              <a className={styles.link} href="./Neptune">
                 Neptune
               </a>
             </li>
             <li>
-              <a className={styles.link} href="#">
+              <a className={styles.link} href="./Quiz">
                 Quiz
               </a>
             </li>
@@ -102,56 +102,56 @@ export default function NavBar() {
         {isMenuOpen && (
           <ul className="flex md:hover:w-full flex-col items-center md:hidden space-y-6">
             <li>
-              <a className={`${styles.link} block`} href="#">
+              <a className={`${styles.link} block`} href="/">
                 Home
               </a>
             </li>
 
             <li>
-              <a className={`${styles.link} block`} href="#">
+              <a className={`${styles.link} block`} href="./Mercury">
                 Mercury
               </a>
             </li>
             <li>
-              <a className={`${styles.link} block`} href="#">
+              <a className={`${styles.link} block`} href="./Venus">
                 Venus
               </a>
             </li>
 
             <li>
-              <a className={`${styles.link} block`} href="#">
+              <a className={`${styles.link} block`} href="./Earth">
                 Earth
               </a>
             </li>
             <li>
-              <a className={`${styles.link} block`} href="#">
+              <a className={`${styles.link} block`} href="./Mars">
                 Mars
               </a>
             </li>
 
             <li>
-              <a className={`${styles.link} block`} href="#">
+              <a className={`${styles.link} block`} href="./Jupter">
                 Jupter
               </a>
             </li>
             <li>
-              <a className={`${styles.link} block`} href="#">
+              <a className={`${styles.link} block`} href="./Saturn">
                 Sapturn
               </a>
             </li>
 
             <li>
-              <a className={`${styles.link} block`} href="#">
+              <a className={`${styles.link} block`} href="./Uranus">
                 Uran
               </a>
             </li>
             <li>
-              <a className={`${styles.link} block`} href="#">
+              <a className={`${styles.link} block`} href="./Neptune">
                 Neptun
               </a>
             </li>
             <li>
-              <a className={`${styles.link} block`} href="#">
+              <a className={`${styles.link} block`} href="./Quiz">
                 Quiz
               </a>
             </li>

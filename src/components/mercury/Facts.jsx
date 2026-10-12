@@ -1,66 +1,107 @@
-import { gsap } from "gsap";
+import gsap from "gsap";
 import { useGSAP } from "@gsap/react";
 import { ScrollTrigger, SplitText } from "gsap/all";
+import mercuryImage from "../../assets/mercury/mercuryImage.png";
 
-gsap.registerPlugin(useGSAP, ScrollTrigger, SplitText);
+gsap.registerPlugin(useGSAP, SplitText, ScrollTrigger);
 
 export default function Facts() {
-   
   const facts = [
-    { id: 1, transform: "translate(13rem, -4ex)", fact: "Has a large metallic core. " },
-    { id: 2, transform: "translate(11rem, -4ex)", fact: "Has an extremely thin exosphere. " },
-    { id: 3, transform: "translate(9rem, -4ex)", fact: "Rocky planet with a solid surface. " },
-    { id: 4, transform: "translate(9rem, -4ex)", fact: "Extreme day-night temperature changes. " },
+    {
+      id: 1,
+      fact: "One year lasts only 88 Earth days. ",
+    },
+    {
+      id: 2,
+      fact: "A solar day lasts about 176 Earth days. ",
+    },
+    {
+      id: 3,
+      fact: "Smallest planet in the Solar System. ",
+    },
+    {
+      id: 4,
+      fact: "Polar craters can contain water ice.",
+    },
   ];
 
   useGSAP(() => {
-    const split = SplitText.create(".split", {
+    const venusText = SplitText.create(".venusText", {
       type: "words, chars",
       mask: "chars",
     });
 
-    const tl = gsap.timeline({
+    gsap.from(venusText.chars, {
+      opacity: 0,
+      y: 20,
+      stagger: 0.02,
+
       scrollTrigger: {
-        trigger: ".mercury-facts",
-        start: "top 70%",
+        trigger: ".venus-facts",
+        start: "top bottom",
         toggleActions: "play reverse play reverse",
       },
     });
-
-    tl.from(".mercury-facts-img", {
-      y: 50,
-      opacity: 0,
-      stagger: 0.01,
-    }).from(
-      split.chars,
-      {
-        opacity: 0,
-        stagger: 0.01,
-      },
-      "<",
-    );
   });
 
   return (
-    <>
-      <div className="h-170 w-screen border-b-2 border-amber-100 border-t-2">
-        <section className="mercury-facts bg-amber-950/90 relative overflow-hidden md:flex h-full justify-center items-center text-center w-screen">
-          <div className="mercury-facts-text h-full flex-1 flex flex-col p-8 justify-center text-white">
-            <h1 className="text-4xl font-normal mb-16 split">Facts</h1>
-            <div className="split ">
-            <ul>
-             {facts.map((data)=>
-             <li key={data.id} style={{ padding: `1.5rem`, /* borderBottom: `2px solid white`,  */transform: data.transform }} > {data.fact}</li>
-            )}
-            </ul>
-            </div>
-            
-          </div>
-          <div className="flex-1/6 h-300 relative w-200 bg-no-repeat bg-center bg-[url('src/assets/mercury/MercuryFacts.png')] border-amber-100 border-2 rounded-l-full flex ">
-           
-          </div>
-        </section>
+    <section className="venus-facts min-h-screen w-full overflow-hidden lg[url('./assets/space.png')] text-white">
+      <div className="flex min-h-screen w-full items-center">
+        {/* IMAGEM */}
+        <div
+          className="
+            hidden
+            h-screen
+            w-1/2
+            items-center
+            justify-center
+            lg:flex
+          "
+        >
+          <img
+            src={mercuryImage}
+            alt="Planet Venus"
+            className="
+              h-full
+              w-full
+              max-w-162.5
+              object-contain
+            "
+          />
+        </div>
+        {/* TEXTO */}
+        <div
+          className="
+            venusText
+            flex
+            w-full
+            flex-col
+            justify-center
+            px-8
+            py-16
+            sm:px-12
+            md:px-16
+            lg:w-1/2
+          "
+        >
+          <h1 className="mb-10 text-center text-4xl font-normal sm:text-5xl lg:text-left">
+            Facts
+          </h1>
+
+          <ul className="mx-auto w-full max-w-xl space-y-6 text-left">
+            {facts.map((data) => (
+              <li
+                key={data.id}
+                className="relative pl-6 text-base leading-7 sm:text-lg"
+              >
+                <span className="absolute left-0 top-3 h-2 w-2 rounded-full bg-amber-300" />
+
+                {data.fact}
+              </li>
+            ))}
+          </ul>
+        </div>
       </div>
-    </>
+    </section>
   );
 }

@@ -10,7 +10,7 @@ export default function Earth() {
       <div className="h-screen w-screen bg-no-repeat bg-center bg-[url('src/assets/earth/earth.png')]">
         <NavBar />
         <section className="flex text-white h-full w-full justify-center items-center">
-          <div className="flex m-8 flex-1 flex-col">
+          <div className="lg:flex items-center justify-center m-8 flex-1 flex-col">
             <h1 className="text-5xl text-center"> Exploration</h1>
             <p className="text-center m-2">
               Earth is studied using satellites, spacecraft, aircraft, and other

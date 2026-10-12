@@ -44,8 +44,8 @@ export default function Curiosity() {
   return (
     <>
       <div className="h-screen w-screen">
-        <section className="flex text-white h-full w-full justufy-center items-center bg-center bg-[url('src/assets/earth/earthView.png')]">
-         <div className="flex flex-col flex-1 h-full justify-center items-center from-amber-950/90 via-amber-950/40 to-transparent">
+        <section className="flex text-white h-full w-full justify-center items-center bg-center bg-[url('src/assets/earth/earthView.png')]">
+         <div className="lg:flex flex-col flex-1 h-full justify-center items-center from-amber-950/90 via-amber-950/40 to-transparent">
                     <div className="absolute">
                       <div className="font-light ">
                         <h2 className="venus-curiosity-text text-5xl text-center">Curiosities</h2>

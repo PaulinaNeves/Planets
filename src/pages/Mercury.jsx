@@ -31,29 +31,21 @@ export default function Mercury() {
     <>
       <NavBar />
       <div className="h-screen ">
-        <section className="mercury-page outline-4 bg-center outline-amber-50 items-center bg-[url('src/assets/mercuryPanet.png')] flex flex-row bg-amber-950/90 justify-center h-full w-screen lg:flex text-wrap justify-items-center">
+        <section className="mercury-page bg-center items-center bg-[url('src/assets/mercury/mercuryFundo.png')] flex flex-row justify-center h-full w-screen lg:flex justify-items-center">
          
 
           <div
-            className="flex-2 w-full md:justify-items-center md:items-center md:justify-center  justify-items-center items-center justify-center m-8 text-white "
+            className="lg:flex-1 w-full md:justify-items-center md:items-center md:justify-center  justify-items-center items-center justify-center m-8 text-white "
 
           >
-            <h1 className="mercuryText text-5xl split text-white">Exploration</h1>
+            <h1 className="mercuryText text-4xl split text-center lg:text-5xl text-white">Exploration</h1>
             <p className=" mercuryText mx-w-xl m-16 text-center">
-              Mercury has been explored by only a few spacecraft because
-              reaching the planet is technically challenging. Mariner 10 was the
-              first spacecraft to visit Mercury, while MESSENGER became the
-              first to orbit the planet and mapped almost its entire surface.
-            </p>
-            <p className="mercuryText mx-w-xl m-16 text-center">
-              Today, BepiColombo is continuing the exploration of Mercury,
-              studying its surface, magnetic field, interior and unusual
-              environment near the Sun.
+            Mercury has been explored by Mariner 10, MESSENGER, and BepiColombo to study its composition, magnetic field, and role in the Solar System. 
             </p>
           </div>
 
            <div
-            className="flex-1/4  flex h-full bg-center bg-no-repeat w-screen"
+            className="flex-1  flex h-full bg-center bg-no-repeat w-screen"
           ></div>
         </section>
         

@@ -4,7 +4,7 @@ export default function PlanetsList() {
   const cards = [
     {
       id: 1,
-      image: "src/assets/venus/venusBigImage.png",
+      image: "src/assets/mercury/mercuryImage.png",
       title: "Mercury",
       info: "Mercury is the closest planet to the Sun and the smallest planet in the Solar System...",
       link: "/Mercury",
@@ -35,28 +35,28 @@ export default function PlanetsList() {
       image: "src/assets/jupter/jupterPlanet.png",
       title: "Jupiter",
       info: "Jupiter is the fifth planet from the Sun and the largest planet in the Solar System...",
-      link: "",
+      link: "/Jupter",
     },
     {
       id: 6,
-      image: "src/assets/venus/venusBigImage.png",
+      image: "src/assets/saturn/saturnImage.png",
       title: "Saturn",
       info: "Saturn is the sixth planet from the Sun and the second-largest planet in the Solar System...",
-      link: "",
+      link: "Saturn",
     },
     {
       id: 7,
-      image: "src/assets/venus/venusBigImage.png",
+      image: "src/assets/uranus/uranusImage.png",
       title: "Uranus",
       info: "Uranus is the seventh planet from the Sun and an ice giant with a blue-green appearance...",
-      link: "",
+      link: "/Uranus",
     },
     {
       id: 8,
-      image: "src/assets/venus/venusBigImage.png",
+      image: "src/assets/neptune/neptuneImage.png",
       title: "Neptune",
       info: "Neptune is the eighth and most distant planet in the Solar System. It is an ice giant known...",
-      link: "",
+      link: "/Neptune",
     },
   ];
 
