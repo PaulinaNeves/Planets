@@ -6,6 +6,7 @@ import PlanetsList from "../components/PlanetsList";
 import gsap from "gsap";
 import { useGSAP } from "@gsap/react";
 import { ScrollTrigger, SplitText } from "gsap/all";
+import mercuryFundo from "../assets/mercury/mercuryFundo.png";
 
 gsap.registerPlugin(ScrollTrigger, SplitText);
 
@@ -31,7 +32,7 @@ export default function Mercury() {
     <>
       <NavBar />
       <div className="h-screen ">
-        <section className="mercury-page bg-center items-center bg-[url('src/assets/mercury/mercuryFundo.png')] flex flex-row justify-center h-full w-screen lg:flex justify-items-center">
+        <section className="mercury-page bg-center items-center flex flex-row justify-center h-full w-screen lg:flex justify-items-center" style={{backgroundImage: `url(${mercuryFundo})`}}>
          
 
           <div

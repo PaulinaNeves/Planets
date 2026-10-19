@@ -4,6 +4,7 @@ import { gsap } from "gsap";
 import { useGSAP } from "@gsap/react";
 import { IoRainy, IoMoon, IoEarth, IoPlanetOutline} from "react-icons/io5";
 import { ScrollTrigger, SplitText } from "gsap/all";
+import saturnView from "../../assets/saturn/saturnView.png";
 
 gsap.registerPlugin(ScrollTrigger, SplitText);
 
@@ -43,7 +44,7 @@ export default function Curiosity() {
   return (
     <>
       <div className="h-screen w-screen font-light">
-        <section className="venus-curiosity border-top-4 md:flex h-full w-full bg-center text-white flex bg-[url('src/assets/saturn/saturnView.png')]">
+        <section className="venus-curiosity border-top-4 md:flex h-full w-full bg-center text-white flex " style={{backgroundImage:`url(${saturnView})`}}>
           <div className="flex flex-col flex-1 h-full justify-center items-center from-amber-950/90 via-amber-950/40 to-transparent">
             <div className="absolute">
               <div className="font-light ">

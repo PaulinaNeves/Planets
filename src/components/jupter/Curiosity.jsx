@@ -7,6 +7,7 @@ import { IoEarth } from "react-icons/io5";
 import { IoMoon } from "react-icons/io5";
 import { IoPlanetOutline } from "react-icons/io5";
 import { ScrollTrigger, SplitText } from "gsap/all";
+import jupterView from "../../assets/jupter/jupterView.png";
 
 gsap.registerPlugin(ScrollTrigger, SplitText);
 
@@ -46,7 +47,10 @@ export default function Curiosity() {
   return (
     <>
       <div className="h-screen w-screen font-light">
-        <section className="jupter-curiosity border-top-4 md:flex h-full w-full bg-center text-white flex bg-[url('src/assets/jupter/jupterView.png')]">
+        <section
+  className="jupter-curiosity border-top-4 md:flex h-full w-full bg-center text-white flex"
+  style={{ backgroundImage: `url(${jupterView})` }}
+>
           <div className="flex flex-col flex-1 h-full justify-center items-center from-amber-950/90 via-amber-950/40 to-transparent">
             <div className="absolute">
               <div className="font-light ">
@@ -78,7 +82,7 @@ export default function Curiosity() {
             </div>
           </div>
 
-          <div className="lg:flex-1 border-opacity-10 to-transparent flex items-center justify-center bg-[url('src/assets/venus/venusCuriosity.png')] "></div>
+           <div className="lg:flex-1 border-opacity-10 to-transparent flex items-center justify-center"></div>
         </section>
       </div>
     </>

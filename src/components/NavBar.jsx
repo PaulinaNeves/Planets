@@ -1,6 +1,7 @@
 import { HiOutlineMenuAlt3 } from "react-icons/hi";
 import { RiCloseLargeFill } from "react-icons/ri";
 import { useState, useEffect } from "react";
+import logo from "../assets/logo.png"
 
 export default function NavBar() {
   const [isMenuOpen, setMenuOpen] = useState(false);
@@ -31,7 +32,7 @@ export default function NavBar() {
       <nav className={`fixed z-50 w-full transition-all duration-200 text-white ${scrolled? ' bg-black/40 backdrop-blur-sm' : ' bg-black/40 backdrop-blur-0 ' }`}>
         <div className="flex p-3 justify-between items-center mx-auto container">
           <img
-            src="./src/assets/ChatGPT_Image_Jul_12__2026__05_12_17_PM-removebg-preview.png"
+            src={logo}
             alt="earth logo"
             className="w-20"
           />

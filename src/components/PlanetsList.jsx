@@ -1,64 +1,73 @@
 import { useEffect, useState } from "react";
+import venusBigImage from "../assets/venus/venusBigImage.png";
+import mercuryImage from "../assets/mercury/mercuryImage.png";
+import earthPlanet from "../assets/earth/earthPlanet.png";
+import marsPlanet from "../assets/mars/marsPlanet.png";
+import jupterPlanet from "../assets/jupter/jupterPlanet.png";
+import saturnImage from "../assets/saturn/saturnImage.png";
+import uranusImage from "../assets/uranus/uranusImage.png";
+import neptuneImage from "../assets/neptune/neptuneImage.png";
+import space from "../assets/space.png";
 
 export default function PlanetsList() {
-  const cards = [
-    {
-      id: 1,
-      image: "src/assets/mercury/mercuryImage.png",
-      title: "Mercury",
-      info: "Mercury is the closest planet to the Sun and the smallest planet in the Solar System...",
-      link: "/Mercury",
-    },
-    {
-      id: 2,
-      image: "src/assets/venus/venusBigImage.png",
-      title: "Venus",
-      info: "Venus is the second planet from the Sun and is similar in size and composition to Earth...",
-      link: "/Venus",
-    },
-    {
-      id: 3,
-      image: "src/assets/earth/earthPlanet.png",
-      title: "Earth",
-      info: "Earth is the third planet from the Sun and the only known world where life exists...",
-      link: "/Earth",
-    },
-    {
-      id: 4,
-      image: "src/assets/mars/marsPlanet.png",
-      title: "Mars",
-      info: "Mars is the fourth planet from the Sun and is known as the “Red Planet” because...",
-      link: "/Mars",
-    },
-    {
-      id: 5,
-      image: "src/assets/jupter/jupterPlanet.png",
-      title: "Jupiter",
-      info: "Jupiter is the fifth planet from the Sun and the largest planet in the Solar System...",
-      link: "/Jupter",
-    },
-    {
-      id: 6,
-      image: "src/assets/saturn/saturnImage.png",
-      title: "Saturn",
-      info: "Saturn is the sixth planet from the Sun and the second-largest planet in the Solar System...",
-      link: "Saturn",
-    },
-    {
-      id: 7,
-      image: "src/assets/uranus/uranusImage.png",
-      title: "Uranus",
-      info: "Uranus is the seventh planet from the Sun and an ice giant with a blue-green appearance...",
-      link: "/Uranus",
-    },
-    {
-      id: 8,
-      image: "src/assets/neptune/neptuneImage.png",
-      title: "Neptune",
-      info: "Neptune is the eighth and most distant planet in the Solar System. It is an ice giant known...",
-      link: "/Neptune",
-    },
-  ];
+ const cards = [
+  {
+    id: 1,
+    image: mercuryImage,
+    title: "Mercury",
+    info: "Mercury is the closest planet to the Sun and the smallest planet in the Solar System...",
+    link: "/Mercury",
+  },
+  {
+    id: 2,
+    image: venusBigImage,
+    title: "Venus",
+    info: "Venus is the second planet from the Sun and is similar in size and composition to Earth...",
+    link: "/Venus",
+  },
+  {
+    id: 3,
+    image: earthPlanet,
+    title: "Earth",
+    info: "Earth is the third planet from the Sun and the only known world where life exists...",
+    link: "/Earth",
+  },
+  {
+    id: 4,
+    image: marsPlanet,
+    title: "Mars",
+    info: "Mars is the fourth planet from the Sun and is known as the “Red Planet” because...",
+    link: "/Mars",
+  },
+  {
+    id: 5,
+    image: jupterPlanet,
+    title: "Jupiter",
+    info: "Jupiter is the fifth planet from the Sun and the largest planet in the Solar System...",
+    link: "/Jupter",
+  },
+  {
+    id: 6,
+    image: saturnImage,
+    title: "Saturn",
+    info: "Saturn is the sixth planet from the Sun and the second-largest planet in the Solar System...",
+    link: "/Saturn",
+  },
+  {
+    id: 7,
+    image: uranusImage,
+    title: "Uranus",
+    info: "Uranus is the seventh planet from the Sun and an ice giant with a blue-green appearance...",
+    link: "/Uranus",
+  },
+  {
+    id: 8,
+    image: neptuneImage,
+    title: "Neptune",
+    info: "Neptune is the eighth and most distant planet in the Solar System. It is an ice giant known...",
+    link: "/Neptune",
+  },
+];
 
   const [currentIndex, setCurrentIndex] = useState(0);
   const [cardsPerView, setCardsPerView] = useState(1);
@@ -109,7 +118,7 @@ export default function PlanetsList() {
   };
 
   return (
-    <div className="min-h-screen w-screen bg-[url('./assets/space.png')] py-16">
+    <div className="min-h-screen w-screen bg-[url('./assets/space.png')] py-16" style={{backgroundImage : `url(${space})`}}>
       <section className="mx-auto w-full max-w-7xl px-6 text-white">
 
         <h1 className="mb-8 text-4xl md:text-5xl">
@@ -146,7 +155,7 @@ export default function PlanetsList() {
                 >
                   {/* IMAGEM */}
                   <div
-                    className="h-50 w-full rounded-t-2xl rounded-ee-[68px] bg-cover bg-center bg-no-repeat"
+                    className="h-55 w-full rounded-t-2xl rounded-ee-[68px] bg-cover bg-center bg-no-repeat"
                     style={{
                       backgroundImage: `url(${item.image})`,
                     }}

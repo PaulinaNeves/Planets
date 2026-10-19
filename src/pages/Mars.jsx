@@ -3,13 +3,14 @@ import NavBar from "../components/NavBar";
 import Curiosity from "../components/mars/Curiosity";
 import Facts from "../components/mars/Facts"
 import PlanetsList from "../components/PlanetsList";
+import marsFundo from "../assets/mars/marsFundo.png";
 
 export default function Mars() {
   return (
     <>
-      <div className="h-screen w-screen bg-no-repeat bg-center bg-[url('src/assets/mars/marsFundo.png')] bg-amber-200">
+      <div className="h-screen w-screen bg-no-repeat bg-center')]">
         <NavBar />
-        <section className="flex text-white h-full w-full justify-center items-center">
+        <section className="flex text-white h-full w-full justify-center items-center" style={{backgroundImage: `url(${marsFundo})`}}>
           <div className="flex m-8 flex-1 flex-col">
             <h1 className="text-5xl text-center"> Exploration</h1>
             <p className="text-center m-2">

@@ -45,7 +45,7 @@ export default function Facts() {
   });
 
   return (
-    <section className="venus-facts min-h-screen w-full overflow-hidden lg[url('./assets/space.png')] text-white">
+    <section className="venus-facts min-h-screen w-full overflow-hidden text-white">
       <div className="flex min-h-screen w-full items-center">
         {/* IMAGEM */}
         <div

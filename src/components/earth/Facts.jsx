@@ -1,6 +1,7 @@
 import gsap from "gsap";
 import { useGSAP } from "@gsap/react";
 import { ScrollTrigger, SplitText } from "gsap/all";
+import earthPlanet from "../../assets/earth/earthPlanet.png"
 
 gsap.registerPlugin(useGSAP, SplitText, ScrollTrigger);
 
@@ -47,8 +48,8 @@ export default function Facts() {
     <>
       <div className="h-screen w-screen">
         <section className="flex text-white h-full w-full">
-          <div className="flex flex-1 flex-col h-full">
-            <img src="src/assets/earth/earthPlanet.png" alt="Earth Image" srcset="" />
+          <div className="flex flex-1 bg-center flex-col h-full">
+            <img src={earthPlanet} alt="Earth Image" srcset="" />
             
           </div>
            <div

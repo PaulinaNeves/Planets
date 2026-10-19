@@ -6,6 +6,7 @@ import PlanetsList from "../components/PlanetsList";
 import gsap from "gsap";
 import { useGSAP } from "@gsap/react";
 import { ScrollTrigger, SplitText } from "gsap/all";
+import JupiterFundo from "../assets/jupter/JupiterFundo.png";
 
 
 gsap.registerPlugin(ScrollTrigger, SplitText);
@@ -32,9 +33,9 @@ export default function Jupter() {
 
   return (
     <>
-      <div className="h-200 bg-[url('src/assets/jupter/JupiterFundo.png')] w-screen bg-no-reapet bg-cover ">
+      <div className="h-200 w-screen bg-no-reapet bg-cover ">
         <NavBar />
-        <section className="flex jupter-page justify-items-center h-full w-full justify-center items-center ">
+        <section className="flex jupter-page justify-items-center h-full w-full justify-center items-center " style={{backgroundImage: `url(${JupiterFundo})`}}>
           <div className="lg:flex-1  w-full md:justify-items-center md:items-center md:justify-center  justify-items-center items-center justify-center m-8 text-white ">
             <h1 className="text-5xl split">Exploration</h1>
             <p className="split text-center ">

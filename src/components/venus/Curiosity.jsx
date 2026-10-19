@@ -6,6 +6,7 @@ import { IoEarth } from "react-icons/io5";
 import { WiThermometer } from "react-icons/wi";
 import { IoPlanetOutline } from "react-icons/io5";
 import { ScrollTrigger, SplitText } from "gsap/all";
+import atimosphere from "../../assets/venus/atimosphere.png";
 
 gsap.registerPlugin(ScrollTrigger, SplitText);
 
@@ -45,7 +46,7 @@ export default function Curiosity() {
   return (
     <>
       <div className="h-screen w-screen font-light">
-        <section className="venus-curiosity border-top-4 md:flex h-full w-full bg-center text-white flex bg-[url('src/assets/venus/atimosphere.png')]">
+        <section className="venus-curiosity border-top-4 md:flex h-full w-full bg-center text-white flex)]" style={{backgroundImage:`url(${atimosphere})`}}>
           <div className="flex flex-col flex-1 h-full justify-center items-center from-amber-950/90 via-amber-950/40 to-transparent">
             <div className="absolute">
               <div className="font-light ">

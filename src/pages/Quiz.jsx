@@ -1,5 +1,6 @@
 import NavBar from "../components/NavBar";
 import { useState } from "react";
+import fundo from "../assets/earth/fundo.png";
 
 export default function Quiz() {
 const questions = [
@@ -140,7 +141,7 @@ const questions = [
     <div className="min-h-screen">
       <NavBar />
 
-      <section className="flex min-h-screen items-center justify-center bg-[url('src/assets/earth/fundo.png')] bg-cover bg-center bg-no-repeat px-4 py-24 text-black">
+      <section className="flex min-h-screen items-center justify-center bg-cover bg-center bg-no-repeat px-4 py-24 text-black" style={{backgroundImage: `url(${fundo})`}}>
         <div className="cards flex min-h-125 w-full max-w-xl flex-col justify-between gap-4 rounded-lg border border-white/30 bg-white/20 p-5 text-center shadow-sm shadow-amber-100 backdrop-blur-sm sm:p-8 lg:p-12">
 
           <h1 className="m-2 text-3xl font-semibold sm:text-4xl">

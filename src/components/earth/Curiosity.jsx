@@ -6,6 +6,7 @@ import { IoEarth } from "react-icons/io5";
 import { WiThermometer } from "react-icons/wi";
 import { IoPlanetOutline } from "react-icons/io5";
 import { ScrollTrigger, SplitText } from "gsap/all";
+import earthView from "../../assets/earth/earthView.png";
 gsap.registerPlugin(SplitText, ScrollTrigger);
 
 export default function Curiosity() {
@@ -44,7 +45,10 @@ export default function Curiosity() {
   return (
     <>
       <div className="h-screen w-screen">
-        <section className="flex text-white h-full w-full justify-center items-center bg-center bg-[url('src/assets/earth/earthView.png')]">
+     <section
+  className="flex text-white h-full w-full justify-center items-center bg-center bg-cover"
+  style={{ backgroundImage: `url(${earthView})` }}
+>
          <div className="lg:flex flex-col flex-1 h-full justify-center items-center from-amber-950/90 via-amber-950/40 to-transparent">
                     <div className="absolute">
                       <div className="font-light ">
