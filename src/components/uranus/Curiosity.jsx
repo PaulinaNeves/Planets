@@ -45,7 +45,7 @@ export default function Curiosity() {
   return (
     <>
       <div className="h-screen w-screen font-light">
-        <section className="uranus-curiosity border-top-4 md:flex h-full w-full  text-white flex bg-[url('src/assets/uranus/uranusView.png')]">
+        <section className="uranus-curiosity border-top-4 md:flex h-full w-full bg-center text-white flex bg-[url('src/assets/uranus/uranusView.png')]">
           <div className="flex flex-col flex-1 h-full justify-center items-center from-amber-950/90 via-amber-950/40 to-transparent">
             <div className="absolute">
               <div className="font-light ">

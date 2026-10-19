@@ -9,7 +9,7 @@ import { ScrollTrigger, SplitText } from "gsap/all";
 gsap.registerPlugin(SplitText, ScrollTrigger);
 
 export default function Curiosity() {
-     useGSAP(() => {
+  useGSAP(() => {
     const split = SplitText.create(".venus-curiosity-text", {
       type: "chars",
       mask: "chars",
@@ -42,47 +42,49 @@ export default function Curiosity() {
   });
 
   return (
-    <>
-      <div className="h-screen w-screen">
-        <section className="flex text-white h-full w-full justufy-center items-center bg-center bg-[url('src/assets/mars/marsView.png')]">
-         <div className="flex flex-col flex-1 h-full justify-center items-center from-amber-950/90 via-amber-950/40 to-transparent">
-                    <div className="absolute">
-                      <div className="font-light ">
-                        <h2 className="venus-curiosity-text text-5xl text-center">Curiosities</h2>
-                        <ul className=" m-16">
-                          <li className="lg:flex flex space-x-4 p-4">
-                            {" "}
-                            <FiSun className="text-2xl md:text-sm" />
-                            <span className="venus-curiosity-text">A day lasts longer than a year.  </span>
-                          </li>
-                          <li className="lg:flex flex space-x-4 p-4">
-                            <IoEarth className="text-2xl" />{" "}
-                            <span className="venus-curiosity-text">
-                              {" "}
-                             
-                              Similar in size to Earth. 
-                            </span>
-                          </li>
-                          <li className="lg:flex flex space-x-4 p-4">
-                            <IoPlanetOutline className="text-2xl" />
-                            <span className="venus-curiosity-text">It is the smallest planet in the Solar System.</span>
-                          </li>
-                          <li className="lg:flex flex space-x-4 p-4">
-                            <WiThermometer className="text-2xl" />
-                            <span className="venus-curiosity-text">
-                              {" "}
-                              Hottest planet in the Solar System.
-                            </span>
-                          </li>
-                        </ul>
-                      </div>
-                    </div>
-                  </div>
-          <div className="flex flex-1 flex-col h-full">
-
-          </div>
-        </section>
-      </div>
-    </>
+     <>
+         <div className="h-screen w-screen font-light">
+           <section className="mars-curiosity border-top-4 md:flex h-full w-full bg-center text-white flex bg-[url('src/assets/mars/marsView.png')]">
+             <div className="flex flex-col flex-1 h-full justify-center items-center from-amber-950/90 via-amber-950/40 to-transparent">
+               <div className="absolute">
+                 <div className="font-light ">
+                   <h2 className="mars-curiosity-text text-5xl text-center">Curiosities</h2>
+                   <ul className=" m-16">
+                  <li className="lg:flex flex space-x-4 p-4">
+                    {" "}
+                    <FiSun className="text-2xl md:text-sm" />
+                    <span className="venus-curiosity-text">
+                      A day lasts longer than a year.{" "}
+                    </span>
+                  </li>
+                  <li className="lg:flex flex space-x-4 p-4">
+                    <IoEarth className="text-2xl" />{" "}
+                    <span className="venus-curiosity-text">
+                      {" "}
+                      Similar in size to Earth.
+                    </span>
+                  </li>
+                  <li className="lg:flex flex space-x-4 p-4">
+                    <IoPlanetOutline className="text-2xl" />
+                    <span className="venus-curiosity-text">
+                      It is the smallest planet in the Solar System.
+                    </span>
+                  </li>
+                  <li className="lg:flex flex space-x-4 p-4">
+                    <WiThermometer className="text-2xl" />
+                    <span className="venus-curiosity-text">
+                      {" "}
+                      Hottest planet in the Solar System.
+                    </span>
+                  </li>
+                </ul>
+                 </div>
+               </div>
+             </div>
+   
+             <div className="lg:flex-1 border-opacity-10 to-transparent flex items-center justify-center bg-[url('src/assets/mars/marsCuriosity.png')] "></div>
+           </section>
+         </div>
+       </>
   );
 }
