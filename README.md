@@ -1,18 +1,45 @@
-# React + Vite
+# The Planets
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive website about the Solar System, built to explore the planets and learn interesting facts about them.
 
-Currently, two official plugins are available:
+**Live Demo:** https://planets-pi-roan.vercel.app/
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
 
-## React Compiler
+- Explore the eight planets of the Solar System.
+- View planet information, facts, and curiosities.
+- Interactive navigation and planet cards.
+- Scroll-based animations and visual effects.
+- Responsive layout for different screen sizes.
+- Interactive quiz about the Solar System.
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+## Technologies
 
-Note: This will impact Vite dev & build performances.
+- React
+- JavaScript
+- Tailwind CSS
+- GSAP
+- Vite
 
-## Expanding the ESLint configuration
+## What I Learned
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- Building reusable components with React.
+- Managing state and user interactions.
+- Creating responsive layouts with Tailwind CSS.
+- Implementing animations with GSAP.
+- Building and deploying a frontend project.
+
+## Run Locally
+
+git clone https://github.com/PaulinaNeves/Planets
+cd planets
+npm install
+npm run dev
+
+## Deployment
+
+Deployed with https://planets-pi-roan.vercel.app/.
+
+## About
+
+This is a personal learning project developed to improve my frontend development skills and build my portfolio as an aspiring software developer.
