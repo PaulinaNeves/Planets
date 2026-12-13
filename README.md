@@ -31,10 +31,10 @@ A responsive website about the Solar System, built to explore the planets and le
 
 ## Run Locally
 
-git clone https://github.com/PaulinaNeves/Planets
-cd planets
-npm install
-npm run dev
+- git clone https://github.com/PaulinaNeves/Planets
+- cd planets
+- npm install
+- npm run dev
 
 ## Deployment
 
